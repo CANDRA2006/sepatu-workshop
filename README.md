@@ -1,3 +1,4 @@
-# Welcome to your Lovable project
+## INI WEB BUAT TUGAS WORKSHOP (YAKALI)
 
-TODO: Document your project here
+### AUTHOR
+CANDRA
